@@ -45,7 +45,7 @@ Need deterministic engineering remediation with a SHA-256 / Ed25519 verification
 
 | Package | Scope | Final Price (§ 19 UStG) | Self-Serve Checkout |
 |---|---|---|---|
-| **Official KoSIT `XRechnung 3.0.2` Report** | 3 official KoSIT v1.6.3 runs (HTML/PDF + XML + Ed25519 seal, RAM-only) | **19 € Endpreis** | [Online Validator & Report →](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) |
+| **KoSIT Validator Report (`XRechnung 3.0.2`, Open-Source KoSIT Validator)** | 3 Open-Source KoSIT v1.6.3 Validator runs (HTML/PDF + XML + Ed25519 seal, RAM-only) | **19 € Endpreis** | [Online Validator & Report →](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) |
 | **360° Website Legal & Security Pack** | Up to 250 pages (WCAG/BFSG, DSGVO, Impressum, DMARC/TLS + code fixes) | **199 € Endpreis** | [Order Online →](https://liebreichsoftware.com/tools/de/audit-beauftragen/?paket=bundle-360-199) |
 | **DMARC / MTA-STS Instant Audit** | Ready-to-apply DNS zone hardening + live re-check (24–48h) | **290 € Endpreis** | [Order Online →](https://liebreichsoftware.com/tools/de/audit-beauftragen/?paket=dmarc-befund-290) |
 | **XRechnung / ZUGFeRD 48h Fix Pack** | Fix BR-CO-10/15, BR-DE-15 & PDF/A-3 sample invoice to 0 KoSIT errors | **390 € Endpreis** | [Order Online →](https://liebreichsoftware.com/tools/de/audit-beauftragen/?paket=erechnung-fix-390) |
@@ -53,10 +53,10 @@ Need deterministic engineering remediation with a SHA-256 / Ed25519 verification
 
 *Alle Preise sind Endpreise gemäß § 19 UStG (keine Umsatzsteuer ausgewiesen). Live Privacy Policy: [liebreichsoftware.com/privacy.html](https://liebreichsoftware.com/privacy.html).*
 
-## Offizieller KoSIT-Prüfbericht (`19 €`), JetBrains IDE Plugins & Atlassian Connect-EOS (`31.01.2027`)
+## KoSIT-Validator-Prüfbericht (XRechnung 3.0.2) (`19 €`), JetBrains IDE Plugins & Atlassian Connect-EOS (`31.01.2027`)
 
-- **Kostenloser Online-XRechnung-/ZUGFeRD-Prüfer + Offizieller KoSIT `XRechnung 3.0.2` Prüfbericht (`19 €` Endpreis gemäß § 19 UStG, keine Umsatzsteuer ausgewiesen):** 3 Prüfläufe mit offiziellem KoSIT v1.6.3, druckfertigem HTML/PDF-Protokoll, rohem KoSIT-XML & Ed25519-Siegel — **100 % RAM-only, Zero-Storage** -> [liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) ([Direkt zum 19 € Prüfbericht](https://liebreichsoftware.com/tools/de/audit-beauftragen/?paket=kosit-pruefbericht-19))
-- **JetBrains Marketplace IDE Plugins (5 Live · 100 % Offline, Zero-Egress — IntelliJ / PhpStorm / WebStorm / Rider / PyCharm):**
+- **Kostenloser Online-XRechnung-/ZUGFeRD-Prüfer + KoSIT-Validator-Prüfbericht (`XRechnung 3.0.2`, Open-Source-KoSIT-Validator) (`19 €` Endpreis gemäß § 19 UStG, keine Umsatzsteuer ausgewiesen):** 3 Prüfläufe mit Open-Source-KoSIT-Validator v1.6.3, druckfertigem HTML/PDF-Protokoll, rohem KoSIT-XML & Ed25519-Siegel — **100 % RAM-only, Zero-Storage** -> [liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) ([Direkt zum 19 € Prüfbericht](https://liebreichsoftware.com/tools/de/audit-beauftragen/?paket=kosit-pruefbericht-19))
+- **JetBrains Marketplace IDE Plugins (`v2027.1.0` · 5 Live · 100 % Offline, Zero-Egress — IntelliJ / PhpStorm / WebStorm / Rider / PyCharm):**
   - [XRechnung Lite (Gratis · #37588)](https://plugins.jetbrains.com/plugin/37588-xrechnung-3-0--zugferd-validator-lite) · [XRechnung Pro (#37131)](https://plugins.jetbrains.com/plugin/37131-xrechnung-3-0--zugferd-en-16931-live-validator) · [ZeroLeak Secret & PII Guard (#37129)](https://plugins.jetbrains.com/plugin/37129-zeroleak-secret--pii-guard) · [BFSG & WCAG 2.2 AA Guard (#37130)](https://plugins.jetbrains.com/plugin/37130-bfsg--wcag-2-2-aa-live-guard) · [NIS2 & DORA Guard (#37721)](https://plugins.jetbrains.com/plugin/37721-nis2--dora-live-compliance-guard) · [Alle Plugins](https://liebreichsoftware.com/apps/#jetbrains-marketplace)
 - **Atlassian `Runs on Atlassian` Connect-EOS `31.01.2027` Suite (`19/19` Live Zero-Egress Forge Apps):**
   - [Connect-EOS `31.01.2027` Migrations-Hub](https://liebreichsoftware.com/atlassian-connect-eos-migration/) · [20 % DACH Solution-Partner-Kit (Free 1–10 User Sandbox)](https://liebreichsoftware.com/de/partner/atlassian/) · [Zero-Egress Trust Center](https://liebreichsoftware.com/trust/) · [DORA Resilience Copilot](https://liebreichsoftware.com/apps/dora-resilience/)

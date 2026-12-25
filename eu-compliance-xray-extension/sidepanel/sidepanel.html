@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liebreich EU Compliance &amp; E-Rechnung 2027 X-Ray — Side Panel</title>
+  <link rel="stylesheet" href="../styles/liquid-glass.css">
+</head>
+<body class="sidepanel-body">
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand-row">
+        <img class="brand-icon" src="../icons/icon-48.png" alt="Liebreich Software" width="28" height="28">
+        <div>
+          <h1 class="brand-title">Liebreich X-Ray</h1>
+          <p class="brand-sub" id="brand-sub">EU Compliance &amp; E-Rechnung 2027 X-Ray</p>
+        </div>
+      </div>
+      <div class="header-controls">
+        <button class="lang-toggle" id="lang-btn" type="button" aria-label="Switch language">EN</button>
+      </div>
+    </header>
+
+    <div class="deadline-strip" id="deadline-strip">
+      Frist 01.01.2027: B2B-E-Rechnungspflicht (UStG) · BFSG aktiv · NIS2 aktiv
+    </div>
+
+    <nav class="tabs" role="tablist" aria-label="Analyse-Bereiche">
+      <button id="tab-website" class="tab-btn" role="tab" type="button" aria-selected="true" aria-controls="panel-website">Website X-Ray</button>
+      <button id="tab-erechnung" class="tab-btn" role="tab" type="button" aria-selected="false" aria-controls="panel-erechnung">E-Rechnung 2027</button>
+      <button id="tab-fixpacks" class="tab-btn" role="tab" type="button" aria-selected="false" aria-controls="panel-fixpacks">Fix-Pakete</button>
+    </nav>
+
+    <!-- ================= PANEL 1: WEBSITE X-RAY ================= -->
+    <section id="panel-website" role="tabpanel" aria-labelledby="tab-website">
+      <div class="btn-row">
+        <button id="sp-scan-btn" class="btn btn-primary" type="button">Aktiven Tab prüfen</button>
+        <button id="sp-highlight-btn" class="btn btn-secondary hidden" type="button">Fehler auf Seite markieren</button>
+        <button id="sp-export-html-btn" class="btn btn-secondary hidden" type="button">HTML-Prüfbericht</button>
+        <button id="sp-export-json-btn" class="btn btn-secondary hidden" type="button">JSON-Export</button>
+      </div>
+
+      <div id="perm-banner" class="card hidden">
+        <p class="finding-detail" id="perm-msg">Für nahtloses Neu-Prüfen beim Tab-Wechsel direkt im Side Panel können Sie optional den Seitenzugriff aktivieren (100 % lokal).</p>
+        <button id="grant-host-btn" class="btn btn-secondary btn-sm" type="button">Side-Panel-Scan für alle Tabs freischalten</button>
+      </div>
+
+      <div id="sp-status" class="status-banner" role="status" aria-live="polite">
+        Klicken Sie auf „Aktiven Tab prüfen“ oder das Erweiterungssymbol auf einer beliebigen Website.
+      </div>
+
+      <div id="sp-score-card" class="card hidden">
+        <div class="score-hero">
+          <div id="sp-grade-orb" class="grade-orb">
+            <span id="sp-grade-letter" class="grade-letter">—</span>
+            <span id="sp-grade-score" class="grade-score">0/100</span>
+          </div>
+          <div class="target-meta">
+            <div id="sp-target-host" class="target-host">—</div>
+            <div id="sp-target-sub" class="target-sub">—</div>
+          </div>
+        </div>
+        <div class="kpi-grid">
+          <div class="kpi-tile"><span id="sp-kpi-p0" class="kpi-val is-p0">0</span><span id="sp-lbl-p0" class="kpi-lbl">P0</span></div>
+          <div class="kpi-tile"><span id="sp-kpi-p1" class="kpi-val is-p1">0</span><span id="sp-lbl-p1" class="kpi-lbl">P1</span></div>
+          <div class="kpi-tile"><span id="sp-kpi-p2" class="kpi-val is-p2">0</span><span id="sp-lbl-p2" class="kpi-lbl">P2</span></div>
+          <div class="kpi-tile"><span id="sp-kpi-pass" class="kpi-val is-pass">0</span><span id="sp-lbl-pass" class="kpi-lbl">OK</span></div>
+        </div>
+      </div>
+
+      <div id="sp-filter-row" class="chip-row hidden" role="group" aria-label="Befund-Filter">
+        <button class="chip is-active" type="button" data-filter="all">Alle</button>
+        <button class="chip" type="button" data-filter="bfsg">BFSG / WCAG</button>
+        <button class="chip" type="button" data-filter="legal">DSGVO / DDG / AI</button>
+        <button class="chip" type="button" data-filter="dns">NIS2 / DMARC</button>
+      </div>
+
+      <div id="sp-findings-list" class="finding-list hidden"></div>
+
+      <div id="sp-passed-card" class="card hidden">
+        <strong id="sp-passed-heading" class="finding-title">Bestandene Prüfungen</strong>
+        <div id="sp-passed-list" class="passed-grid"></div>
+      </div>
+
+      <div id="sp-cta-card" class="card card-accent pack-card hidden">
+        <div class="pack-head">
+          <strong id="sp-cta-title">360° Website-Paket</strong>
+          <span id="sp-cta-price" class="pack-price">199 € Endpreis</span>
+        </div>
+        <p id="sp-cta-desc" class="finding-detail"></p>
+        <a id="sp-cta-link" class="btn btn-primary btn-full" href="https://liebreichsoftware.com/tools/de/audit-beauftragen/?paket=bundle-360-199" target="_blank" rel="noopener noreferrer">
+          Direkt zum Self-Serve-Checkout →
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= PANEL 2: E-RECHNUNG 2027 ================= -->
+    <section id="panel-erechnung" class="hidden" role="tabpanel" aria-labelledby="tab-erechnung">
+      <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="XRechnung XML oder ZUGFeRD PDF auswählen">
+        <p id="drop-title" class="drop-title">XRechnung XML oder ZUGFeRD PDF/A-3 hier ablegen</p>
+        <p id="drop-sub" class="drop-sub">100 % lokal im Browser — 0 Bytes verlassen Ihr Gerät. Unterstützt UBL 2.1, UN/CEFACT CII &amp; eingebettete PDF/A-3-Rechnungen.</p>
+        <button id="pick-file-btn" class="btn btn-primary btn-sm" type="button">XML / PDF auswählen</button>
+        <input id="file-input" class="sr-only" type="file" accept=".xml,.pdf,application/xml,text/xml,application/pdf">
+      </div>
+
+      <div class="btn-row">
+        <button id="demo-valid-btn" class="btn btn-secondary btn-sm" type="button">Demo: Gültige XRechnung 3.0</button>
+        <button id="demo-broken-btn" class="btn btn-secondary btn-sm" type="button">Demo: Fehlerhafte Rechnung</button>
+        <button id="inv-export-html-btn" class="btn btn-secondary btn-sm hidden" type="button">HTML-Prüfbericht</button>
+      </div>
+
+      <div id="inv-status" class="status-banner hidden" role="status" aria-live="polite"></div>
+
+      <div id="inv-meta-card" class="card hidden">
+        <strong id="inv-meta-title" class="finding-title">Rechnungs-Metadaten</strong>
+        <div id="inv-meta-grid" class="meta-grid"></div>
+      </div>
+
+      <div id="inv-findings-list" class="finding-list hidden"></div>
+
+      <div id="inv-passed-card" class="card hidden">
+        <strong id="inv-passed-heading" class="finding-title">Bestandene EN 16931 Regeln</strong>
+        <div id="inv-passed-list" class="passed-grid"></div>
+      </div>
+
+      <div id="inv-cta-card" class="card card-accent pack-card hidden">
+        <div class="pack-head">
+          <strong id="inv-cta-title">XRechnung / ZUGFeRD 48h-Fixpaket</strong>
+          <span id="inv-cta-price" class="pack-price">390 € Endpreis (§ 19 UStG)</span>
+        </div>
+        <p id="inv-cta-desc" class="finding-detail"></p>
+        <a id="inv-cta-link" class="btn btn-primary btn-full" href="https://liebreichsoftware.com/tools/de/audit-beauftragen/?paket=erechnung-fix-390" target="_blank" rel="noopener noreferrer">
+          Direkt zum Self-Serve-Checkout →
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= PANEL 3: FIX-PAKETE (§ 19 UStG) ================= -->
+    <section id="panel-fixpacks" class="hidden" role="tabpanel" aria-labelledby="tab-fixpacks">
+      <div class="status-banner" id="ustg-banner">
+        Alle Preise sind Endpreise gemäß § 19 UStG (keine Umsatzsteuer ausgewiesen). Sofortiger Self-Serve-Checkout per Stripe oder B2B-Rechnung — ohne Verkaufsgespräche.
+      </div>
+      <div id="packs-list" class="finding-list"></div>
+      <div class="card">
+        <p id="privacy-detail" class="footer-note"></p>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>

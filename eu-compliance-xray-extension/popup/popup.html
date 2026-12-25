@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liebreich EU Compliance &amp; E-Rechnung 2027 X-Ray</title>
+  <link rel="stylesheet" href="../styles/liquid-glass.css">
+</head>
+<body class="popup-body">
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand-row">
+        <img class="brand-icon" src="../icons/icon-48.png" alt="Liebreich Software" width="28" height="28">
+        <div>
+          <h1 class="brand-title">Liebreich X-Ray</h1>
+          <p class="brand-sub" id="brand-sub">EU Compliance &amp; E-Rechnung 2027</p>
+        </div>
+      </div>
+      <div class="header-controls">
+        <button class="lang-toggle" id="lang-btn" type="button" aria-label="Switch language">DE / EN</button>
+      </div>
+    </header>
+
+    <div class="deadline-strip" id="deadline-strip">
+      <span>Frist 01.01.2027: E-Rechnung · BFSG · NIS2</span>
+    </div>
+
+    <div id="status-box" class="status-banner" role="status" aria-live="polite">
+      Analysiere aktive Seite…
+    </div>
+
+    <section id="result-card" class="card hidden" aria-label="Compliance Ergebnis">
+      <div class="score-hero">
+        <div id="grade-orb" class="grade-orb">
+          <span id="grade-letter" class="grade-letter">—</span>
+          <span id="grade-score" class="grade-score">0/100</span>
+        </div>
+        <div class="target-meta">
+          <div id="target-host" class="target-host">—</div>
+          <div id="target-sub" class="target-sub">—</div>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-tile"><span id="kpi-p0" class="kpi-val is-p0">0</span><span id="lbl-p0" class="kpi-lbl">P0</span></div>
+        <div class="kpi-tile"><span id="kpi-p1" class="kpi-val is-p1">0</span><span id="lbl-p1" class="kpi-lbl">P1</span></div>
+        <div class="kpi-tile"><span id="kpi-p2" class="kpi-val is-p2">0</span><span id="lbl-p2" class="kpi-lbl">P2</span></div>
+        <div class="kpi-tile"><span id="kpi-pass" class="kpi-val is-pass">0</span><span id="lbl-pass" class="kpi-lbl">OK</span></div>
+      </div>
+    </section>
+
+    <section id="top-findings-wrap" class="finding-list hidden" aria-label="Wichtigste Befunde"></section>
+
+    <section id="cta-card" class="card card-accent pack-card hidden" aria-label="Empfohlenes Fixpaket">
+      <div class="pack-head">
+        <strong id="cta-title">360° Website-Paket</strong>
+        <span id="cta-price" class="pack-price">199 € Endpreis</span>
+      </div>
+      <p id="cta-desc" class="finding-detail"></p>
+      <a id="cta-link" class="btn btn-primary btn-full" href="https://liebreichsoftware.com/tools/de/audit-beauftragen/?paket=bundle-360-199" target="_blank" rel="noopener noreferrer">
+        Direkt zum Self-Serve-Checkout →
+      </a>
+    </section>
+
+    <div class="btn-row">
+      <button id="open-sidepanel-btn" class="btn btn-primary btn-full" type="button">
+        Side Panel &amp; E-Rechnung-Prüfer öffnen →
+      </button>
+      <button id="rescan-btn" class="btn btn-secondary btn-full" type="button">
+        Aktiven Tab neu prüfen
+      </button>
+    </div>
+
+    <p id="privacy-foot" class="footer-note">
+      100 % lokal · Zero-Egress. Alle Preise sind Endpreise gemäß § 19 UStG.
+    </p>
+  </main>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

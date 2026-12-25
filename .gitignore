@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+.pytest_cache/
+dist/
+FORGOTTEN_ASSETS_TRIAGE_MATRIX.md
+UNEXPLORED_10X_VECTORS_SCORECARD.md
+SHA256SUMS.txt

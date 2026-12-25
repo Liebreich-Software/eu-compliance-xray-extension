@@ -1,0 +1,19 @@
+name: CI — MV3 Unit & Contract Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test-and-package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run unit, Cheater-RED & static contract tests
+        run: node --test tests/unit_tests.mjs
+      - name: Verify deterministic Chrome/Edge + Firefox MV3 packaging
+        run: bash eu-compliance-xray-extension/package-extension.sh

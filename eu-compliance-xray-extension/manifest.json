@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Liebreich EU Compliance & E-Rechnung 2027 X-Ray",
   "short_name": "Liebreich X-Ray",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-egress 1-click BFSG/WCAG 2.2, DSGVO/Impressum, EU AI Act, DMARC/NIS2 DNS & local XRechnung 3.0 / ZUGFeRD 2.3 XML inspector.",
   "homepage_url": "https://liebreichsoftware.com/tools/",
   "icons": {

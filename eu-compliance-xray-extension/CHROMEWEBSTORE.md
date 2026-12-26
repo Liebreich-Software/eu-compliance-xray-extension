@@ -1,7 +1,7 @@
 # Chrome Web Store & Microsoft Edge Add-ons Listing — Liebreich EU Compliance & E-Rechnung 2027 X-Ray
 
-> Last Updated: 2026-12-25
-> **Zero-Cost Fast Track:** Identical MV3 ZIP (`dist/liebreich-eu-compliance-xray-v1.0.0.zip`) publishes to **Microsoft Edge Add-ons (`$0` developer registration)** and **Chrome Web Store** (`$5` one-time developer registration if not already created).
+> Last Updated: 2026-12-26
+> **Zero-Cost Fast Track:** Identical MV3 ZIP (`dist/liebreich-eu-compliance-xray-v1.0.1.zip`) publishes to **Microsoft Edge Add-ons (`$0` developer registration)** and **Chrome Web Store** (`$5` one-time developer registration if not already created).
 
 ## Store Listing
 
@@ -118,7 +118,8 @@ https://liebreichsoftware.com/tools/
 
 | Version | Date | Changes | Status |
 |---------|------|---------|--------|
-| 1.0.0 | 2026-12-25 | Initial public release: 14 BFSG/WCAG 2.2 AA checks, 8 DSGVO/DDG/AI Act checks, live Cloudflare DoH NIS2/DMARC/SPF/MTA-STS/CAA DNS inspector, 100% local XRechnung 3.0 / ZUGFeRD 2.3 XML & PDF/A-3 validator, standalone HTML/JSON report export, DE/EN UI. | Ready for Store Upload |
+| 1.0.1 | 2026-12-26 | Synced 2027 ecosystem funnels (36 German E-Rechnung & ERP rescue guides, 19/19 Atlassian Forge sandboxes, bilingual DE\|EN A4 CISO sheet, 20% Partner Margin Calculator, 199 EUR/mo CI Release Gate, 7/7 JetBrains v2027.1.1). | Ready for Store Upload |
+| 1.0.0 | 2026-12-25 | Initial public release: 14 BFSG/WCAG 2.2 AA checks, 8 DSGVO/DDG/AI Act checks, live Cloudflare DoH NIS2/DMARC/SPF/MTA-STS/CAA DNS inspector, 100% local XRechnung 3.0 / ZUGFeRD 2.3 XML & PDF/A-3 validator, standalone HTML/JSON report export, DE/EN UI. | Superseded by 1.0.1 |
 
 ## Review Notes
 

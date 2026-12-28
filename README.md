@@ -33,10 +33,10 @@ DACH web agencies, Steuerberater, CFOs, and engineering teams inspect dozens of 
 
 ## Quick Install (Zero Cost — Chrome, Edge & Firefox)
 
-Download the pre-built release bundles from [Releases v1.0.0](https://github.com/Liebreich-Software/eu-compliance-xray-extension/releases/tag/v1.0.0):
+Download the pre-built release bundles from [Releases v1.0.1](https://github.com/Liebreich-Software/eu-compliance-xray-extension/releases/tag/v1.0.1):
 
-- **Chrome / Microsoft Edge / Brave (MV3):** Download `liebreich-eu-compliance-xray-chrome-edge-v1.0.0.zip`, unzip, open `chrome://extensions` (or `edge://extensions`), enable **Developer Mode**, and click **Load unpacked**.
-- **Mozilla Firefox 121+ (MV3):** Download `liebreich-eu-compliance-xray-firefox-v1.0.0.zip`, open `about:debugging#/runtime/this-firefox` -> **Load Temporary Add-on** (or install once published on Firefox AMO).
+- **Chrome / Microsoft Edge / Brave (MV3):** Download `liebreich-eu-compliance-xray-chrome-edge-v1.0.1.zip`, unzip, open `chrome://extensions` (or `edge://extensions`), enable **Developer Mode**, and click **Load unpacked**.
+- **Mozilla Firefox 121+ (MV3):** Download `liebreich-eu-compliance-xray-firefox-v1.0.1.zip`, open `about:debugging#/runtime/this-firefox` -> **Load Temporary Add-on** (or install once published on Firefox AMO).
 - **Bonus Postman Collection (20 Live REST/MCP Endpoints):** Import `liebreich-compliance-api.postman_collection.json` directly into Postman.
 
 ## Turnkey Self-Serve Remediation (Liebreich Software — Zero Sales Calls)
